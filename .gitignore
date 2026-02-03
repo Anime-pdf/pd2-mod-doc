@@ -1,5 +1,21 @@
+# IDEs
 .idea/
 .vs/
 .vscode/
+
+# Build dirs
 cmake-build*/
 build*/
+
+# Copilation output
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
