@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 4.0)
+cmake_minimum_required(VERSION 3.20)
 
 ### Common
 if(CMAKE_SIZEOF_VOID_P EQUAL 4)
